@@ -28,7 +28,7 @@ class MainActivity : Activity() {
             gravity = android.view.Gravity.BOTTOM
             setPadding((20 * dp).toInt(), (48 * dp).toInt(), (20 * dp).toInt(), (20 * dp).toInt())
             background = GradientDrawable(GradientDrawable.Orientation.TL_BR, intArrayOf(Color.parseColor("#39347A"), Color.parseColor("#141233")))
-            addView(texto("Instalador de Mods", 30f, "#FFFFFF", true))
+            addView(texto("Instalador de mods", 30f, "#FFFFFF", true))
             addView(texto("Among Us", 30f, "#8FE3F0", true))
         })
         val corpo = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding((20 * dp).toInt(), (16 * dp).toInt(), (20 * dp).toInt(), (24 * dp).toInt()) }
